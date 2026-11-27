@@ -162,16 +162,16 @@ footer h3{margin-top:0}
 <div class="wrap">
 
 <header>
-  <p class="kicker">Market Research · Late 2025 – Nov 2026 · Local-First Edition · সর্বশেষ আপডেট: 19 November 2026</p>
+  <p class="kicker">Market Research · Late 2025 – Nov 2026 · Local-First Edition · সর্বশেষ আপডেট: 26 November 2026</p>
   <h1>ফ্রি <span class="hl">Local AI Models</span> — Motion Design-এর পুরো পাইপলাইনের জন্য</h1>
   <p class="lede">Content idea ও story থেকে voice, storyboard আর final video — প্রতিটা স্টেজে এখন কোন <strong>ফ্রি, নিজের PC-তে রান হওয়া</strong> মডেলটা সবচেয়ে ভালো কাজ করবে, কোনটা commercial client work-এ legally safe, আর কোনটায় কত VRAM লাগবে — সব এক জায়গায়। Cloud এখানে শুধু fallback হিসেবে brief-এ আছে।</p>
   <div class="hero-stats">
     <div class="stat"><b>$0</b><span>পুরো local stack-এর software cost</span></div>
     <div class="stat"><b>5</b><span>পাইপলাইন স্টেজ — idea → final output</span></div>
     <div class="stat"><b>8–64 + 8–24 GB</b><span>RAM ও VRAM — দুটো tier selector-ই নিচে Hardware-তে</span></div>
-    <div class="stat"><b>🆕 বাংলা</b><span>Maya 2 Native — প্রথম serious local Bengali TTS candidate (Stage 2)</span></div>
+    <div class="stat"><b>🆕 বাংলা ×3</b><span>Bengali TTS candidates এখন THREE — Maya 2 Native, ZONOS3-Mini, indic-tiny-tts-bengali (Stage 2)</span></div>
   </div>
-  <div class="note-bar"><b>সবচেয়ে জরুরি সত্যটা আগে:</b> এই সপ্তাহে বদলেছে — <strong>Maya 2 Native</strong> (Oct 2026, Apache 2.0) হলো <strong>প্রথম serious local Bengali TTS candidate</strong>; final client VO-তে ব্যবহারের আগে আসল Bangla script-এ নিজে test করে নাও, কারণ finals-এর quality এখনো hands-on verify হয়নি। আরেকটা trap: <strong>code-এর licence আর weights-এর licence এক নয়</strong> — "open-source" মানেই commercial use allowed না, আর community/kommunity licence মানেই revenue cap বা শর্ত আছে।</div>
+  <div class="note-bar"><b>সবচেয়ে জরুরি সত্যটা আগে:</b> এই সপ্তাহে (update #4) <strong>কোনো #1 pick বদলায়নি</strong> — Qwen3-14B, Qwen3-TTS 1.7B, Qwen-Image, FLUX 3 Image [klein], Wan 2.2 আর Maya 2 Native আগের মতোই #1। নতুন এসেছে: <strong>Inkling 2 Mini</strong> (32 GB+ Mac-এ Ollama-তে নতুন Stage 1 contender), <strong>Kitten TTS 2 family</strong> (ultra-light CPU TTS) আর <strong>indic-tiny-tts-bengali</strong> — তৃতীয় local Bengali TTS test candidate। আরেকটা trap: <strong>code-এর licence আর weights-এর licence এক নয়</strong> — "open-source" মানেই commercial use allowed না, আর community/kommunity licence মানেই revenue cap বা শর্ত আছে।</div>
 </header>
 
 <nav class="toc" aria-label="বিভাগসমূহ">
@@ -190,16 +190,17 @@ footer h3{margin-top:0}
 
 <!-- ============ WHAT'S NEW ============ -->
 <section id="whatsnew" style="padding-top:30px">
-  <div class="sec-head"><span class="sec-num">UPDATE</span><h2>এই সপ্তাহে যা নতুন <span style="font-size:17px;color:var(--ink3)">(What's new — 19 Nov 2026 · update #3)</span></h2></div>
-  <p class="sec-sub">Weekly update #3 — ছয়টা verified change, নিচের প্রতিটা affected table, pick আর warning-এও apply করা হয়েছে। কোনো #1 pick বদলায়নি: Qwen3-14B, Qwen3-TTS 1.7B, Qwen-Image, FLUX 3 Image [klein], Wan 2.2 আর Maya 2 Native আগের মতোই #1।</p>
+  <div class="sec-head"><span class="sec-num">UPDATE</span><h2>এই সপ্তাহে যা নতুন <span style="font-size:17px;color:var(--ink3)">(What's new — 26 Nov 2026 · update #4)</span></h2></div>
+  <p class="sec-sub">Weekly update #4 — নিচের প্রতিটা verified change affected table, pick আর warning-এও apply করা হয়েছে। <b>কোনো #1 pick বদলায়নি:</b> Qwen3-14B, Qwen3-TTS 1.7B, Qwen-Image, FLUX 3 Image [klein], Wan 2.2 আর Maya 2 Native আগের মতোই #1।</p>
   <div class="card">
     <ul class="tight" style="margin:0">
-      <li><b>Stage 2 — নতুন Bengali TTS: ZONOS3-Mini 🆕</b> (Zyphra, 9 Nov 2026) — 43 languages-এ Bengali সহ, Apache 2.0, zero-shot cloning, আর সবচেয়ে বড় কথা: <b>CPU-তেই real-time চলে, GPU লাগে না</b> — প্রথম Bengali-capable local TTS যেটা GPU ছাড়াই চলে। Caveat নিচে Stage 2 table-এ: text normalisation মাত্র 9 languages-এ (Bengali নেই), তাই Bangla script-এ numbers/dates যেমন লেখা তেমনই পড়বে — final-এর আগে আসল script-এ test করো।</li>
-      <li><b>Stage 3 — নতুন 16MP image model: MiniMax H3-Image 🆕</b> (MiniMax, 10 Nov 2026) — 33.1B DiT, 4096×4096 (16-megapixel) output, generation + editing up to 16 reference images, ComfyUI 0.45.0+ native support। ⚠️ Licence: MiniMax Community License — Bangladesh-এ commercial use allowed, <b>কিন্তু US, EU, UK আর South Korea excluded</b>, আর US$1M annual revenue-র উপরে MiniMax-এর prior written authorisation লাগবে (H3 video-র US$20M threshold থেকে আলাদা)। Full weights ~135 GB — workstation only; pruned GGUF/FP8 builds 6.88–14.1 GB-তে 8–16 GB VRAM-এ চলে heavy RAM offloading দিয়ে।</li>
-      <li><b>Stage 1 — দুটো নতুন 24 GB alternative:</b> <b>Muse Glimmer 30B</b> (Meta, 10 Aug 2026, Apache 2.0 + separate usage policy) — EQ-Bench Creative Writing v3-তে 1804 score, rank 28/146, permissively-licensed desktop model-গুলোর মধ্যে highest-ranked; আর <b>Qwen3.6-35B-A3B</b> (Alibaba, Apr 2026, Apache 2.0, MoE 35B/3B active) — ~143 tokens/s-এ fast alternative। দুটোই Stage 1 table-তে যোগ হয়েছে; Bengali ability দুটোরই unverified / separately benchmarked না — নিজের script-এ test করো।</li>
-      <li><b>Stage 1 — cloud watch update: Qwen4-Max এখন generally available</b> (16 Nov 2026) — API-only model <span class="cmd">qwen4-max</span> (2.4T MoE, 71B active, 1M context, native vision), <b>এখনো কোনো open weights নেই</b>। Preview শেষ 25 Nov। ⚠️ Hugging Face-এ "Qwen4-27B" নামের repo গুলো third-party placeholder, Alibaba-র না।</li>
-      <li><b>Runners — current versions (সংশোধনসহ):</b> ComfyUI <b>0.46.0</b> (18 Nov 2026); Ollama <b>0.40.16 stable</b> (9 Nov 2026) — ⚠️ <b>0.40.17 (10 Nov) শুধু pre-release, stable না</b>; আগের update-এ গাইড ভুল করে 0.40.17-কে current বলেছিল, এটা এখন ঠিক করা হয়েছে। LM Studio 0.4.28 অপরিবর্তিত।</li>
-      <li><b>Cloud TTS — তারিখ বদলেছে:</b> Google Gemini 2.5/3.1 TTS preview retirement <b>17 Nov থেকে পিছিয়ে 18 Dec 2026</b> হয়েছে (replacements: gemini-3.8-flash-tts / gemini-3.8-flash-lite-tts, GA 22 Sep 2026)। Gemini 2.5 Pro/Flash 1 Dec 2026-এ retire হবে, তবে calls auto-rerouted হবে। OpenAI TTS retirement 6 Jan 2027 অপরিবর্তিত।</li>
+      <li><b>Stage 1 — নতুন Mac contender: Inkling 2 Mini 🆕</b> (Thinking Machines Lab, 20 Nov 2026) — Apache 2.0, 26.4B looped MoE, ~20 GB checkpoint, 1M context — <b>32 GB+ Mac-এ Ollama-তে নতুন Stage 1 contender</b>; Windows/consumer-GPU-তে #1 বদলায়নি। বিস্তারিত Stage 1 table-এ।</li>
+      <li><b>Stage 2 — দুটো নতুন TTS:</b> <b>Kitten TTS 2 family</b> (KittenML, announced 19 Nov 2026) — Apache 2.0, ultra-light CPU TTS (Pico ~7M / ~4 MB থেকে Mini ~82M); আর <b>indic-tiny-tts-bengali</b> (Oct 2026, CC-BY-4.0, CPU) — <b>তৃতীয় local Bengali TTS test candidate</b>। Bengali candidates এখন THREE: Maya 2 Native, ZONOS3-Mini, indic-tiny-tts-bengali — তিনটাই untested hands-on, dialect unstated।</li>
+      <li><b>Stage 4 — নতুন H3 speed option: pi-H3 1.0 🆕</b> (Lakonik, 21 Nov 2026) — MiniMax H3-র 2/4-step video accelerator, ~24–32 GB VRAM। ⚠️ Community licence — <b>US, EU, UK আর South Korea বাদ</b> (Bangladesh covered), client work-এ flag করো।</li>
+      <li><b>Stage 3 — নতুন speed option: MOSS-Image 4-step distillation LoRA 🆕</b> (community, 19 Nov 2026) — Apache 2.0, 50 steps → 4 steps-এ <b>~14× faster</b>; author-reported quality claim only — client work-এর আগে test করো।</li>
+      <li><b>Runners — current versions:</b> Ollama <b>0.40.18 stable</b> (24 Nov 2026) · LM Studio <b>0.4.29</b> (25 Nov 2026) · Pinokio <b>8.4.1</b> (24 Nov 2026) · ComfyUI এখনো <b>0.46.0</b> — ⚠️ <b>0.46.0 DirectML support তুলে দিয়েছে</b>, তাই AMD/Intel-GPU Windows user-রা 0.45.x-এ থাকবে।</li>
+      <li><b>Stage 1 — cloud watch update: Qwen4-Max preview retired 25 Nov 2026</b> — hosted <span class="cmd">qwen4-max-preview</span> (11–25 Nov) শেষ; Qwen4-Max GA (16 Nov) API-only, <b>এখনো কোনো open weights নেই</b>। "Qwen4-27B" HF repo গুলো third-party placeholder।</li>
+      <li style="color:var(--ink3)"><b>আগের update (#3, 19 Nov) এক লাইনে:</b> ZONOS3-Mini (প্রথম CPU Bengali TTS), MiniMax H3-Image (16MP), Muse Glimmer 30B আর Qwen3.6-35B-A3B Stage 1-এ যোগ হয়েছিল; runner version correction (Ollama 0.40.17 শুধু pre-release) আর Gemini TTS retirement 18 Dec-এ পিছিয়েছিল।</li>
       <li style="color:var(--ink3)"><b>আগের update (#2, 12 Nov) এক লাইনে:</b> Chatterbox retired ঘোষণা হয়েছিল, আর English VO cloning-এর #1 pick হয়েছিল Qwen3-TTS 1.7B।</li>
     </ul>
   </div>
@@ -318,23 +319,24 @@ footer h3{margin-top:0}
 <!-- ============ RUNNERS ============ -->
 <section id="runners">
   <div class="sec-head"><span class="sec-num">SETUP</span><h2>আগে এই ৩টা Runner ইন্সটল করো</h2></div>
-  <p class="sec-sub">মডেলগুলো সরাসরি চলে না — runner লাগে। Non-coder designer হিসেবে সবচেয়ে সহজ পথ: Pinokio দিয়ে ComfyUI ইন্সটল, LM Studio দিয়ে LLM। <b>Current versions (19 Nov 2026):</b> ComfyUI 0.46.0 (18 Nov 2026 — 0.45.0 [10 Nov] MiniMax-H3-Image, RelayVSR আর Qwen3.x text-generation speed দ্বিগুণ [mtp=auto] এনেছে; 0.46.0-তে LTX ও MiniMax H3-Image partner nodes + workflow templates v0.11.106; FLUX 3 klein-এর জন্য 0.41+ বাধ্যতামূলক), Ollama 0.40.16 stable (9 Nov 2026 — 0.40.17 শুধু pre-release, stable না), LM Studio 0.4.28 (31 Oct 2026, অপরিবর্তিত)। Recommendation অপরিবর্তিত। নতুন bonus: <b>RelayVSR</b> (ComfyUI 0.45.0 থেকে) — local Apache-2.0 2x/4x video upscaler, Wan 2.2 clip finish করতে খুব কাজের।</p>
+  <p class="sec-sub">মডেলগুলো সরাসরি চলে না — runner লাগে। Non-coder designer হিসেবে সবচেয়ে সহজ পথ: Pinokio দিয়ে ComfyUI ইন্সটল, LM Studio দিয়ে LLM। <b>Current versions (26 Nov 2026):</b> ComfyUI 0.46.0 (18 Nov 2026 — 19–26 Nov window-এ কোনো নতুন stable নেই, 26 Nov live verified; 0.45.0 [10 Nov] MiniMax-H3-Image, RelayVSR আর Qwen3.x text-generation speed দ্বিগুণ [mtp=auto] এনেছে; 0.46.0-তে LTX ও MiniMax H3-Image partner nodes + workflow templates v0.11.106; FLUX 3 klein-এর জন্য 0.41+ বাধ্যতামূলক; ⚠️ <b>0.46.0 DirectML support তুলে দিয়েছে</b> — AMD/Intel-GPU Windows user-রা 0.45.x বা আগের version-এ থাকবে), Ollama 0.40.18 stable (24 Nov 2026), LM Studio 0.4.29 (25 Nov 2026), Pinokio 8.4.1 (24 Nov 2026)। Recommendation অপরিবর্তিত। নতুন bonus: <b>RelayVSR</b> (ComfyUI 0.45.0 থেকে) — local Apache-2.0 2x/4x video upscaler, Wan 2.2 clip finish করতে খুব কাজের।</p>
   <div class="grid c3">
     <div class="card">
       <h3>Pinokio — সেরা installer</h3>
       <p>Free, MIT-licensed। ComfyUI, Ollama, Wan 2.1/2.2, HunyuanVideo, TTS apps — সব 1-click install। প্রতিটা app-এর Python/CUDA আলাদা রাখে, তাই install clash হয় না। Guidance: image-এর জন্য ~6 GB VRAM, video-র জন্য ~12 GB+; NVIDIA সবচেয়ে safe।</p>
+      <p>Current version: <b>Pinokio 8.4.1</b> (24 Nov 2026) — 8.4.0-তে Agent Messenger আর Universal Bar এসেছে। ⚠️ Linux build 25 Nov rebuild হয়েছে (<span class="cmd">GLIBC_2.42 not found</span> fix) — 25 Nov-এর আগে download করে থাকলে আবার download করো।</p>
       <p>⚠️ Caveat: community-তে Windows/Mac install freeze-এর report আছে — convenience হিসেবে নাও, pro infrastructure হিসেবে না।</p>
       <p class="src">Source: aixploria.com, thegtmdirectory.com</p>
     </div>
     <div class="card">
       <h3>LM Studio — LLM-এর জন্য (GUI)</h3>
-      <p>Model browser + chat, terminal লাগে না। July 2025 থেকে commercial use-এর জন্যও free (app নিজে closed-source)। Minimum recommendation: 16 GB RAM / 4 GB VRAM। Current version: <b>LM Studio 0.4.28</b> (31 Oct 2026, অপরিবর্তিত)।</p>
-      <p><b>Ollama</b> (current stable <b>0.40.16</b>, 9 Nov 2026 — ⚠️ 0.40.17 [10 Nov] শুধু pre-release, stable হিসেবে ধরো না) হলো বিকল্প — CLI + desktop app, <span class="cmd">ollama run qwen3:14b</span> এক command-এই মডেল চলে, OpenAI-compatible local API-ও দেয়। দুটোই ভেতরে llama.cpp/GGUF — hardware physics একই।</p>
+      <p>Model browser + chat, terminal লাগে না। July 2025 থেকে commercial use-এর জন্যও free (app নিজে closed-source)। Minimum recommendation: 16 GB RAM / 4 GB VRAM। Current version: <b>LM Studio 0.4.29</b> (25 Nov 2026) — Model Search page হিসেবে, per-model engine/version override, Mac-এ GGUF/MLX-এর জন্য Splash, Inkling parsing।</p>
+      <p><b>Ollama</b> (current stable <b>0.40.18</b>, 24 Nov 2026 — Inkling 2 Mini Metal kernel, llama.cpp b12651, JetPack 5 support dropped) হলো বিকল্প — CLI + desktop app, <span class="cmd">ollama run qwen3:14b</span> এক command-এই মডেল চলে, OpenAI-compatible local API-ও দেয়। দুটোই ভেতরে llama.cpp/GGUF — hardware physics একই।</p>
       <p class="src">Source: storagereview.com, guidetoartificialintelligence.com</p>
     </div>
     <div class="card">
       <h3>ComfyUI — Image + Video-র একমাত্র runner</h3>
-      <p>Node-based, free/open-source। Image আর video মডেলের জন্য এটাই standard — Ollama/LM Studio-তে diffusion মডেল চলে না, ওটা আলাদা জগৎ। Manual Python/CUDA setup এড়াতে <b>Pinokio দিয়ে ইন্সটল করো</b>। Current version: <b>0.46.0</b> (18 Nov 2026 — LTX ও MiniMax H3-Image partner nodes + workflow templates v0.11.106; এর আগের 0.45.0 [10 Nov]-তে এসেছে MiniMax-H3-Image native support, RelayVSR upscaler, আর Qwen3.x text-generation speed দ্বিগুণ [mtp=auto সেট করো]) — নতুন FLUX 3 Image [klein] চালাতে <b>0.41 বা তার বেশি</b> লাগবেই, আর MiniMax H3-Image-এর জন্য <b>0.45.0+</b> লাগবে।</p>
+      <p>Node-based, free/open-source। Image আর video মডেলের জন্য এটাই standard — Ollama/LM Studio-তে diffusion মডেল চলে না, ওটা আলাদা জগৎ। Manual Python/CUDA setup এড়াতে <b>Pinokio দিয়ে ইন্সটল করো</b>। Current version: <b>0.46.0</b> (18 Nov 2026 — LTX ও MiniMax H3-Image partner nodes + workflow templates v0.11.106; এর আগের 0.45.0 [10 Nov]-তে এসেছে MiniMax-H3-Image native support, RelayVSR upscaler, আর Qwen3.x text-generation speed দ্বিগুণ [mtp=auto সেট করো]) — 19–26 Nov window-এ কোনো নতুন stable নেই (26 Nov live verified)। ⚠️ <b>0.46.0 DirectML support তুলে দিয়েছে</b> (official release notes, PR #17711) — AMD/Intel-GPU Windows user-রা <b>0.45.x বা আগের version-এ থাকবে</b>। নতুন FLUX 3 Image [klein] চালাতে <b>0.41 বা তার বেশি</b> লাগবেই, আর MiniMax H3-Image-এর জন্য <b>0.45.0+</b> লাগবে।</p>
       <p>Storyboard frame (Stage 3) আর সেই frame animate করা (Stage 4) — দুটোই এখানে হবে। Bonus: <b>RelayVSR</b> (0.45.0 থেকে built-in) হলো local Apache-2.0 2x/4x video upscaler — Wan 2.2 clip গুলো finish / upscale করতে ব্যবহার করো।</p>
     </div>
   </div>
@@ -392,6 +394,13 @@ footer h3{margin-top:0}
         <td data-l="বাংলা">আলাদাভাবে benchmark হয়নি — নিজের script-এ verify করো</td>
       </tr>
       <tr>
+        <td class="name">Inkling 2 Mini ⭐🆕<small>Thinking Machines Lab · 20 Nov 2026 · 24 GB / Mac alternative · Ollama <span class="cmd">inkling-2-mini</span></small></td>
+        <td data-l="Licence">Apache 2.0 <span class="badge b-ok">✅ Commercial OK</span> + separate acceptable use policy</td>
+        <td data-l="Size / VRAM">26.4B total / 3.4B active / 5.4B effective (looped MoE) · ~20 GB checkpoint · <b>1M context</b> · Ollama-তে <b>32 GB+ Mac</b> (Ollama 0.40.17+ লাগবে), GGUF via Unsloth / llama.cpp, LM Studio 0.4.29-এ reasoning + tool-call parsing আছে</td>
+        <td data-l="Writing">Text + image input, tool calling + adjustable reasoning। Vendor-reported benchmark: <b>79.2% SWE-Bench Verified, DeepSWE 48.2%</b> — ⚠️ vendor-reported, independent না; creative-writing quality Qwen3.8-27B-র সাথে A/B না করে switch করো না</td>
+        <td data-l="বাংলা">Unbenchmarked — এটা <b>Mac-এর জন্য contender</b>; Windows/consumer-GPU-তে #1 (Qwen3-14B) বদলায়নি</td>
+      </tr>
+      <tr>
         <td class="name">Qwen3-8B<small>low-VRAM option</small></td>
         <td data-l="Licence">Apache 2.0 <span class="badge b-ok">✅ Yes</span></td>
         <td data-l="Size / VRAM">5.2 GB · ~5–6 GB VRAM / 8 GB card</td>
@@ -442,14 +451,14 @@ footer h3{margin-top:0}
       </tr>
     </tbody>
   </table>
-  <p>👁️ <b>Cloud watch (local pick না):</b> <b>Qwen4-Max — generally available 16 Nov 2026</b>, API-only model <span class="cmd">qwen4-max</span> (2.4T MoE, 71B active, 1M context, native vision) — <b>এখনো কোনো open weights নেই</b>। Alibaba বলেছে smaller Qwen4 models পরে open weights-এ আসবে, কিন্তু কোনোটার নাম বা date দেয়নি। Preview শেষ 25 Nov 2026। ⚠️ <b>সতর্কতা:</b> Hugging Face-এ "Qwen4-27B" নামের repo গুলো third-party placeholder — Alibaba-র official release না, ওগুলো download কোরো না।</p>
+  <p>👁️ <b>Cloud watch (local pick না):</b> <b>Qwen4-Max — generally available 16 Nov 2026</b>, API-only model <span class="cmd">qwen4-max</span> (2.4T MoE, 71B active, 1M context, native vision) — <b>এখনো কোনো open weights নেই</b>। Hosted <span class="cmd">qwen4-max-preview</span> (11–25 Nov) <b>25 Nov 2026-এ retired</b> হয়েছে। Alibaba বলেছে smaller Qwen4 models পরে open weights-এ আসবে, কিন্তু কোনোটার নাম বা date দেয়নি। ⚠️ <b>সতর্কতা:</b> Hugging Face-এ "Qwen4-27B" নামের repo গুলো third-party placeholder — Alibaba-র official release না, ওগুলো download কোরো না।</p>
   <p class="src">Sources: spheron.network, dexity.com, intelligibberish.com, induwara.lk, promptquorum.com</p>
 </section>
 
 <!-- ============ STAGE 2 ============ -->
 <section id="stage2">
   <div class="sec-head"><span class="sec-num">STAGE 2</span><h2>Voice Generation / TTS — Local Models</h2></div>
-  <div class="okbox"><b>🆕 Headline (update #3 · 19 Nov 2026):</b> নতুন <strong>ZONOS3-Mini</strong> (Zyphra, 9 Nov 2026, Apache 2.0) এসেছে — Bengali সহ 43 languages, আর <b>CPU-তেই real-time চলে</b>। তাই Bengali plan এখন বদলেছে: <b>Bengali test candidates এখন TWO — Maya 2 Native (~12 GB VRAM) আর ZONOS3-Mini (CPU)</b> — দুটোকেই আসল Bangla script-এ test করো; <b>Piper bn_BD থাকে শুধু CPU fallback হিসেবে timing/drafts-এর জন্য</b>। আগের headline (12 Nov) অপরিবর্তিত আছে: <strong>Chatterbox RETIRED ⛔</strong> — Resemble AI 4 Nov 2026-এ README-তে official notice দিয়েছে: <em>"As of August 2026, Chatterbox is retired research and is no longer maintained."</em> Code MIT licence-এ archive হিসেবে public থাকবে, কিন্তু support, update বা paid tier কিছুই নেই — তাই English client-VO cloning-এর <strong>#1 pick এখন Qwen3-TTS 1.7B</strong> (Apache 2.0, actively maintained, 3-second voice cloning, ~8 GB VRAM, CUDA-only)। <strong>Maya 2 Native</strong> (Oct 2026, Apache 2.0) এখনো <strong>প্রথম serious GPU-based local Bengali TTS candidate</strong>। <b>তবে সাবধান:</b> final client VO-তে ব্যবহারের আগে <b>আসল Bangla script-এ নিজে test করো</b> — finals-এর quality এখনো hands-on verified না, আর model card-এ বলা নেই এর Bengali <b>bn-BD নাকি bn-IN</b> dialect। Plan: <b>English final VO = Qwen3-TTS</b>, <b>Bangla VO = Maya 2 Native আর ZONOS3-Mini দুটোই test করে যেটা ভালো, না হলে cloud/human</b>।</div>
+  <div class="okbox"><b>🆕 Headline (update #4 · 26 Nov 2026):</b> নতুন <strong>indic-tiny-tts-bengali</strong> (sulabhkatiyar, Oct 2026, CC-BY-4.0, CPU/ONNX) এসেছে — তাই Bengali plan এখন: <b>Bengali test candidates এখন THREE — Maya 2 Native (~12 GB VRAM), ZONOS3-Mini (CPU) আর indic-tiny-tts-bengali (CPU)</b> — তিনটাই untested hands-on, dialect unstated; আসল Bangla script-এ test করো; <b>Piper bn_BD থাকে শুধু CPU fallback হিসেবে timing/drafts-এর জন্য</b>। আরেকটা নতুন: <strong>Kitten TTS 2 family</strong> (KittenML, announced 19 Nov 2026, Apache 2.0) — ultra-light CPU TTS, তবে <b>Bengali নেই</b>। আগের headline (19 Nov) অপরিবর্তিত আছে: নতুন <strong>ZONOS3-Mini</strong> (Zyphra, 9 Nov 2026, Apache 2.0) এসেছে — Bengali সহ 43 languages, আর <b>CPU-তেই real-time চলে</b>। আগের headline (12 Nov) অপরিবর্তিত আছে: <strong>Chatterbox RETIRED ⛔</strong> — Resemble AI 4 Nov 2026-এ README-তে official notice দিয়েছে: <em>"As of August 2026, Chatterbox is retired research and is no longer maintained."</em> Code MIT licence-এ archive হিসেবে public থাকবে, কিন্তু support, update বা paid tier কিছুই নেই — তাই English client-VO cloning-এর <strong>#1 pick এখন Qwen3-TTS 1.7B</strong> (Apache 2.0, actively maintained, 3-second voice cloning, ~8 GB VRAM, CUDA-only)। <strong>Maya 2 Native</strong> (Oct 2026, Apache 2.0) এখনো <strong>প্রথম serious GPU-based local Bengali TTS candidate</strong>। <b>তবে সাবধান:</b> final client VO-তে ব্যবহারের আগে <b>আসল Bangla script-এ নিজে test করো</b> — finals-এর quality এখনো hands-on verified না, আর model card-এ বলা নেই এর Bengali <b>bn-BD নাকি bn-IN</b> dialect। Plan: <b>English final VO = Qwen3-TTS</b>, <b>Bangla VO = Maya 2 Native, ZONOS3-Mini আর indic-tiny-tts-bengali — তিনটাই test করে যেটা ভালো, না হলে cloud/human</b>।</div>
 
   <div class="pick">
     <div class="pick-main">
@@ -499,6 +508,20 @@ footer h3{margin-top:0}
         <td data-l="Cloning">✅ Zero-shot voice cloning + word-level emotion / pace / delivery control — ⚠️ একটা hands-on test-এ cloning-কে "a little plasticky" বলা হয়েছে; খুব নতুন, track record কম — final-এর আগে আসল Bangla script-এ test করো</td>
       </tr>
       <tr>
+        <td class="name">Kitten TTS 2 family ⭐🆕<small>KittenML · announced 19 Nov 2026 · ultra-light CPU pick</small></td>
+        <td data-l="Licence">Apache 2.0 <span class="badge b-ok">✅ Fully commercial</span> (tiny family) — ⚠️ cloning/emotion-ওয়ালা আলাদা 1.7B Kitten-TTS-2 <b>Stellon Labs Community License</b> <span class="badge b-warn">⚠️ NOT Apache 2.0</span></td>
+        <td data-l="Hardware">Pico ~7M / ~4 MB · Nano ~17M / ~8.8 MB · Mini ~82M / ~48 MB (int4) — <b>ONNX, CPU-only, PyTorch লাগে না</b> · 24 kHz</td>
+        <td data-l="Languages">Mini: 16 languages, 118 voices — <span class="badge b-no">❌ কোনো Bengali নেই</span></td>
+        <td data-l="Cloning">❌ Tiny model-গুলোতে cloning বা emotion control নেই (সেগুলো আলাদা 1.7B-তে) · ⚠️ <b>Day-one punctuation bug reported 20 Nov</b> — narration-এ ব্যবহারের আগে test করো · <b>Scratch/temp narration-এর জন্য, final VO-র জন্য না</b></td>
+      </tr>
+      <tr>
+        <td class="name">indic-tiny-tts-bengali ⭐🆕<small>sulabhkatiyar · Oct 2026 · নতুন Bengali draft candidate</small></td>
+        <td data-l="Licence">CC-BY-4.0 <span class="badge b-ok">✅</span> (card-এ tag করা — <b>client use-এর আগে verify করো</b>)</td>
+        <td data-l="Hardware">22.5M params — <b>CPU, ONNX</b></td>
+        <td data-l="Languages"><b>Bengali script only</b> — 2 voices (1 female / 1 male) · dialect bn-BD vs bn-IN unstated · 2.1% CER on FLORES-200 (vendor-reported)</td>
+        <td data-l="Cloning">❌ No cloning — <b>draft/timing-এর জন্য, final VO-র জন্য না</b></td>
+      </tr>
+      <tr>
         <td class="name">Kokoro-82M ⭐<small>সবচেয়ে সহজ · speed/draft-এর #1</small></td>
         <td data-l="Licence">Apache 2.0 (weights + code) <span class="badge b-ok">✅ Yes</span></td>
         <td data-l="Hardware">82M params, ~327 MB — <b>CPU-তেই চলে</b>, real-time থেকে fast</td>
@@ -523,14 +546,14 @@ footer h3{margin-top:0}
         <td class="name">Piper<small>এখন শুধু CPU fallback — timing/draft</small></td>
         <td data-l="Licence">Engine: original MIT, active fork <span class="mono">piper1-gpl</span> এখন GPL-3.0 <span class="badge b-warn">⚠️</span> — commercial use allowed, তবে engine embed/redistribute করলে copyleft। <b>প্রতিটা voice-এর licence আলাদা — voice card check করো</b></td>
         <td data-l="Hardware">CPU / Raspberry Pi class; প্রতি voice &lt;100 MB</td>
-        <td data-l="Languages">50+ — এর মধ্যে <span class="cmd">bn_BD-google-medium</span> (Bangla, Bangladesh) + bn_IN voices <span class="badge b-info">শুধু draft</span> — Bengali-র আসল local candidates এখন TWO: Maya 2 Native (~12 GB VRAM) আর ZONOS3-Mini (CPU) — দুটোই test করো; Piper থাকে শুধু timing/draft fallback</td>
+        <td data-l="Languages">50+ — এর মধ্যে <span class="cmd">bn_BD-google-medium</span> (Bangla, Bangladesh) + bn_IN voices <span class="badge b-info">শুধু draft</span> — Bengali-র আসল local candidates এখন THREE: Maya 2 Native (~12 GB VRAM), ZONOS3-Mini (CPU) আর indic-tiny-tts-bengali (CPU) — তিনটাই test করো; Piper থাকে শুধু timing/draft fallback</td>
         <td data-l="Cloning">❌ Cloning/emotion নেই; quality intelligible-but-flat (VITS) — এখন এর ভূমিকা শুধু <b>CPU fallback: animatic timing/scratch draft</b>, <b>final client audio-র জন্য না</b></td>
       </tr>
       <tr>
-        <td class="name">Kitten TTS 2 👁️<small>watch item · 30 Sep 2026</small></td>
-        <td data-l="Licence"><b>Stellon Labs Community License</b> <span class="badge b-warn">⚠️ NOT Apache 2.0</span> — শর্ত পড়ে তারপর commercial use</td>
-        <td data-l="Hardware">1.7B params · 🆕 <b>kitten-tts-2-mini</b> এসেছে 13 Nov 2026 (82M, Apache 2.0, ONNX, CPU-only)</td>
-        <td data-l="Languages">115 voices, voice cloning আছে — Bengali support এই update-এ verified না · mini variant: 16 languages, 118 voices — Bengali confirmed না</td>
+        <td class="name">Kitten TTS 2 (1.7B) 👁️<small>watch item · 30 Sep 2026 · 🆕 update #4-এ confirmed</small></td>
+        <td data-l="Licence"><b>Stellon Labs Community License</b> <span class="badge b-warn">⚠️ NOT Apache 2.0</span> — শর্ত পড়ে তারপর commercial use · 🆕 <b>Confirmed (update #4): tiny family (Pico/Nano/Mini) Apache 2.0 ✅</b> — উপরের Kitten TTS 2 family row দেখো</td>
+        <td data-l="Hardware">1.7B params — cloning/emotion control এই বড় model-এই; tiny family CPU-only ONNX (উপরের row)</td>
+        <td data-l="Languages">115 voices, voice cloning আছে — 🆕 <b>Confirmed: tiny model-গুলোতে Bengali নেই</b></td>
         <td data-l="Cloning">✅ Cloning — watch item মাত্র, এখনো pick না</td>
       </tr>
       <tr>
@@ -606,6 +629,13 @@ footer h3{margin-top:0}
         <td data-l="Text">⚠️ Early reports: reference-face likeness H3 video থেকে weaker — client work-এর আগে test করো · Qwen-Image / FLUX 3 [klein]-এর #1 pick status বদলায়নি</td>
       </tr>
       <tr>
+        <td class="name">MOSS-Image 4-step LoRA ⭐🆕<small>community · 19 Nov 2026 (updated 20 ও 25 Nov) · speed option</small></td>
+        <td data-l="Licence">Apache 2.0 <span class="badge b-ok">✅ Unrestricted</span></td>
+        <td data-l="VRAM">MOSS-Image base-এর সঙ্গে ComfyUI-তে LoRA হিসেবে চলে</td>
+        <td data-l="শক্তি">Distillation LoRA: <b>50 steps CFG 3 → 4 steps CFG 1</b> — ~14× কম GPU time (author-measured: 22 images at 1024² in 26.6 s vs 387.3 s) · ComfyUI-তে text-to-image, layout-to-image আর image edits</td>
+        <td data-l="Text">⚠️ Author-reported quality claim only — photoreal face দুর্বল, মাঝে মাঝে missing limbs; <b>client work-এর আগে test করো</b></td>
+      </tr>
+      <tr>
         <td class="name">Qwen-Image ⭐<small>20B MMDiT · current update: Qwen-Image-2512 (Dec 2025)</small></td>
         <td data-l="Licence">Apache 2.0 <span class="badge b-ok">✅ Unrestricted</span></td>
         <td data-l="VRAM">BF16 40 GB+ · FP8 ~16–24 GB · GGUF Q4 &lt;12 GB tier</td>
@@ -664,6 +694,8 @@ footer h3{margin-top:0}
     </tbody>
   </table>
 
+  <p>⚡ <b>Speed note (নতুন model না):</b> Qwen-Image-2.1 community accelerator — <b>PixelHead v0.3</b> (24 Nov 2026, VAE decode 17.9× faster) আর <b>TailSteer</b> (25 Nov 2026, multi-turn edit drift fix) — দুটোই speed-only।</p>
+
   <h3>Board সাজানোর টুল (generator না) — brief</h3>
   <div class="grid c2">
     <div class="card"><h4>✅ Free / Local pick: Figma + ComfyUI frames — $0 extra</h4><p>তোমার stack-এ already আছে, client-রাও Figma comments চেনে। এটাই recommendation।</p></div>
@@ -693,7 +725,7 @@ footer h3{margin-top:0}
     </dl></div>
   </div>
 
-  <div class="warnbox"><b>⚠️ Wan-এর নতুন ভার্সনের জন্য অপেক্ষা কোরো না — re-verified 15 Nov 2026:</b> open Wan line <strong>Wan 2.2 (Apache 2.0)-তেই শেষ, Wan 2.2-ই এখনো latest local Wan</strong>। Wan 2.5-এর weights কখনো ship হয়নি, Wan 2.6 ছিল API-only, আর Wan 2.7 (Mar 2026) ও Wan 3.0 (beta Aug 2026) — দুটোই API-only, <b>Wan 3.0-র এখনো কোনো open weights নেই (15 Nov 2026-এ re-verified)</b>। আর 2 Nov check-এর পর থেকে <b>কোনো নতুন base video model open weights-এ ship হয়নি</b>। Local plan সবসময় 2.2 দিয়েই বানাও। Finishing-এর জন্য ComfyUI 0.45.0 থেকে আসা <b>RelayVSR</b> (local Apache-2.0 2x/4x video upscaler) Wan 2.2 clip upscale করতে ব্যবহার করো।</div>
+  <div class="warnbox"><b>⚠️ Wan-এর নতুন ভার্সনের জন্য অপেক্ষা কোরো না — re-verified 26 Nov 2026:</b> open Wan line <strong>Wan 2.2 (Apache 2.0)-তেই শেষ, Wan 2.2-ই এখনো latest local Wan</strong>। Wan 2.5-এর weights কখনো ship হয়নি, Wan 2.6 ছিল API-only, আর Wan 2.7 (Mar 2026) ও Wan 3.0 (beta Aug 2026) — দুটোই API-only, <b>Wan 3.0-র এখনো কোনো open weights নেই (26 Nov 2026-এ re-verified — Wan-AI HF org-এ শুধু Wan 2.2 family-ই আছে)</b>। আর 2 Nov check-এর পর থেকে <b>কোনো নতুন base video model open weights-এ ship হয়নি</b>। Local plan সবসময় 2.2 দিয়েই বানাও। Finishing-এর জন্য ComfyUI 0.45.0 থেকে আসা <b>RelayVSR</b> (local Apache-2.0 2x/4x video upscaler) Wan 2.2 clip upscale করতে ব্যবহার করো।</div>
 
   <table class="models">
     <thead><tr><th>Model</th><th>Licence → Commercial?</th><th>VRAM / RAM</th><th>Output / Best Use</th><th>Cloud-এর সঙ্গে Gap</th></tr></thead>
@@ -718,6 +750,13 @@ footer h3{margin-top:0}
         <td data-l="VRAM">8.19 GB stated</td>
         <td data-l="Output">Low-res draft / previz — প্রায় যেকোনো GPU-তে</td>
         <td data-l="Gap">Quality লক্ষণীয়ভাবে পুরনো — previz only</td>
+      </tr>
+      <tr>
+        <td class="name">pi-H3 1.0 ⭐🆕<small>Lakonik · 21 Nov 2026 · H3 speed option</small></td>
+        <td data-l="Licence"><b>MiniMax H3 Community Licence</b> <span class="badge b-warn">⚠️</span> — derivative, <b>NOT Apache 2.0</b>; US, EU, UK আর South Korea-তে local deployment-এ separate authorisation লাগে (<b>Bangladesh covered</b>) — client work-এ flag করো</td>
+        <td data-l="VRAM">~24–32 GB (base H3 teacher-এর 48 GB+ থেকে কম)</td>
+        <td data-l="Output">2-step আর 4-step distillation adapter — <b>video + audio একসাথে</b>; ComfyUI via ComfyUI-piFlow (ComfyUI ≥ 0.45.0 লাগবে)</td>
+        <td data-l="Gap">MiniMax H3-র speed option — teacher-এর সঙ্গে quality/speed trade-off নিজে test করো; licence territory clause মাথায় রাখো</td>
       </tr>
       <tr>
         <td class="name">HunyuanVideo 1.5<small>Tencent · 8.3B · Nov 2025</small></td>
@@ -757,6 +796,7 @@ footer h3{margin-top:0}
     </tbody>
   </table>
   <p>Mentions: <b>Mochi 1</b> (Apache 2.0, full ~60 GB) আর <b>AnimateDiff</b> (Apache motion module, licence তোমার SD checkpoint অনুযায়ী — ComfyUI-তে stylised 2D/looping social clip-এর জন্য এখনো handy)। দুটোই photoreal কাজে superseded।</p>
+  <p>⚡ <b>Speed / patch notes (নতুন base model না):</b> <b>HunyuanVideo 1.5 LightX2V 4-step LoRA</b> (23 Nov 2026, community, speed-only); <b>LTX-Desktop v1.3.3</b> (22/23 Nov 2026, Apache 2.0, routine patch); <b>PAN2</b> (IFM/MBZUAI, Apache 2.0, 29B world-simulation video, ~80 GB VRAM — <b>datacentre only, consumer pick না</b>)।</p>
   <p>👁️ <b>Watch items (pick না):</b> <b>MiniMax H3</b> — 33B, community licence (EU/UK/South Korea/US excluded), VRAM published না; <b>Kandinsky 6.0 Video</b> — MIT, 5-second clip with audio। দুটোরই VRAM/quality তোমার hardware-এ verified না — তাই শুধু নজরে রাখো, plan-এ ধরো না।</p>
 
   <div class="card" style="margin-top:14px">
@@ -798,7 +838,7 @@ footer h3{margin-top:0}
   <div class="flow">
     <div class="step"><div class="step-dot">1</div><div class="step-body"><b>Setup — Pinokio</b><p>Pinokio ইন্সটল করে তার ভেতর থেকে <b>LM Studio</b> আর <b>ComfyUI</b> বসাও। বাকি সব এর পর।</p></div></div>
     <div class="step"><div class="step-dot">2</div><div class="step-body"><b>Idea + Script — LM Studio · Qwen3-14B</b><p>Hook, story, 60s script (~130–160 words), shot list। Temperature 0.9–1.1-তে creative draft। 24 GB card থাকলে step-up: <b>Qwen3.8-27B</b>।</p></div></div>
-    <div class="step"><div class="step-dot">3</div><div class="step-body"><b>Voice — Qwen3-TTS / Maya 2 Native / ZONOS3-Mini / Kokoro / Piper</b><p>English final VO: <b>Qwen3-TTS 1.7B</b> (3-second voice clone সহ; Chatterbox retire হয়েছে — 4 Nov 2026)। Scratch/timing: <b>Kokoro</b>। Bangla: candidates এখন TWO — <b>Maya 2 Native</b> (~12 GB VRAM) আর <b>ZONOS3-Mini</b> (CPU, GPU লাগে না) — দুটোকেই final-এর আগে আসল Bangla script-এ test করো; timing draft-এর CPU fallback <b>Piper bn_BD</b> (শুধু drafts), না হলে cloud/human (নিচে Cloud Fallback দেখো)।</p></div></div>
+    <div class="step"><div class="step-dot">3</div><div class="step-body"><b>Voice — Qwen3-TTS / Maya 2 Native / ZONOS3-Mini / Kokoro / Piper</b><p>English final VO: <b>Qwen3-TTS 1.7B</b> (3-second voice clone সহ; Chatterbox retire হয়েছে — 4 Nov 2026)। Scratch/timing: <b>Kokoro</b>। Bangla: candidates এখন THREE — <b>Maya 2 Native</b> (~12 GB VRAM), <b>ZONOS3-Mini</b> (CPU, GPU লাগে না) আর <b>indic-tiny-tts-bengali</b> (CPU) — তিনটাই final-এর আগে আসল Bangla script-এ test করো; timing draft-এর CPU fallback <b>Piper bn_BD</b> (শুধু drafts), না হলে cloud/human (নিচে Cloud Fallback দেখো)।</p></div></div>
     <div class="step"><div class="step-dot">4</div><div class="step-body"><b>Storyboard — ComfyUI · Qwen-Image-Edit + FLUX 3 klein</b><p>Text/product frame-এ Qwen-Image, photoreal frame-এ <b>FLUX 3 Image [klein]</b> (Kommunity licence-র US$5M cap মাথায় রেখে; fully Apache fallback FLUX.1-schnell), fast photoreal-এ Z-Image Turbo। Consistency: LoRA + ControlNet + IP-Adapter + fixed seed। Board ও client comments: <b>Figma</b>। বাংলা type এখানেই আসল text layer হিসেবে বসবে।</p></div></div>
     <div class="step"><div class="step-dot">5</div><div class="step-body"><b>Animate — ComfyUI · Wan 2.2 I2V</b><p>Storyboard frame গুলোই first frame — 5s করে hero insert, product move, background generate করো। Speed লাগলে LTX। Finish-এ <b>RelayVSR</b> (ComfyUI 0.45.0+, Apache-2.0) দিয়ে 2x/4x upscale করো।</p></div></div>
     <div class="step"><div class="step-dot">6</div><div class="step-body"><b>Finish — Premiere + After Effects</b><p>Assemble, titles, Bangla type, grade, sound mix। Timeline-এর gap-এ Adobe-র in-timeline generative tool — শুধু দরকার হলে। Social cut-down একই Figma/ComfyUI asset থেকে।</p></div></div>
@@ -812,7 +852,7 @@ footer h3{margin-top:0}
   <p class="sec-sub">Licence গুলো এই research-এর summary — legal advice না। তুমি যে exact checkpoint download করবে, তার model card নিজে পড়ো; এই market-এর #1 trap-ই হলো code licence ≠ weights licence।</p>
   <div class="trap"><b>Trap 1 — FLUX.1 [dev] ≠ FLUX.1 [schnell].</b> Dev = non-commercial weights (কিছু reading-এ output commercial usable হলেও, BFL licence ছাড়া paid pipeline dev-এর ওপর বানিও না — public price নেই)। Schnell = Apache 2.0, fully commercial। Client work-এ schnell/SDXL-ই safe।</div>
   <div class="trap"><b>Trap 2 — XTTS-v2, F5-TTS, Fish Speech (S1/S2)-এর open weights = NON-commercial।</b> Quality যতই ভালো হোক, paid client work-এ legally ব্যবহার করা যাবে না। আর Coqui মৃত — XTTS-এর licence কেনার উপায়ও নেই।</div>
-  <div class="trap"><b>Trap 3 — "Community licence" ≠ Apache।</b> Llama, Gemma 3, HunyuanVideo, LTX-2.x, CogVideoX-5B সবই শর্ত সাপেক্ষে commercial use দেয় (user cap / revenue cap / territory exclusion)। Bangladesh-এর solo designer হিসেবে তুমি fine — তবু clause টা পড়ে নাও। একই কথা নতুনগুলোতেও: <b>FLUX 3 Image [klein]</b>-এর Kommunity License = commercial use শুধু <b>US$5M annual revenue-র নিচে</b>; <b>Kitten TTS 2</b>-র Stellon Labs Community License-ও Apache 2.0 না। আর নতুন <b>Fish Audio Drama 3</b>-র Community License v1.0 = free commercial use শুধু <b>US$500k annual revenue-র নিচে</b> (hosted TTS/cloning service-এর জন্য আলাদা licence)। নতুন <b>MiniMax H3-Image</b>-র MiniMax Community License = Bangladesh-এ commercial allowed, কিন্তু <b>US, EU, UK, South Korea excluded</b> আর US$1M annual revenue-র উপরে prior written authorisation লাগবে।</div>
+  <div class="trap"><b>Trap 3 — "Community licence" ≠ Apache।</b> Llama, Gemma 3, HunyuanVideo, LTX-2.x, CogVideoX-5B সবই শর্ত সাপেক্ষে commercial use দেয় (user cap / revenue cap / territory exclusion)। Bangladesh-এর solo designer হিসেবে তুমি fine — তবু clause টা পড়ে নাও। একই কথা নতুনগুলোতেও: <b>FLUX 3 Image [klein]</b>-এর Kommunity License = commercial use শুধু <b>US$5M annual revenue-র নিচে</b>; <b>Kitten TTS 2</b>-র Stellon Labs Community License-ও Apache 2.0 না। আর নতুন <b>Fish Audio Drama 3</b>-র Community License v1.0 = free commercial use শুধু <b>US$500k annual revenue-র নিচে</b> (hosted TTS/cloning service-এর জন্য আলাদা licence)। নতুন <b>MiniMax H3-Image</b>-র MiniMax Community License = Bangladesh-এ commercial allowed, কিন্তু <b>US, EU, UK, South Korea excluded</b> আর US$1M annual revenue-র উপরে prior written authorisation লাগবে। নতুন <b>pi-H3 1.0</b>-ও একই MiniMax H3 community licence inherit করে — <b>US/EU/UK/South Korea excluded</b> (Bangladesh covered), client work-এ flag করো।</div>
   <div class="trap"><b>Trap 4 (নতুন) — Qwen-Image-2.1 আর FLUX.2-র বড় ভার্সন = NON-commercial।</b> <b>Qwen-Image-2.1</b> (Sep 2026) ও এর Turbo checkpoint Qwen Research License-এ — <b>client work-এ কখনো না</b>; commercial-safe Qwen-Image line এখনো 20B মডেলটাই, বর্তমান update <b>Qwen-Image-2512</b> (Dec 2025, Apache 2.0)। তেমনি <b>FLUX.2 [klein] 9B</b> আর <b>FLUX.2 [dev] 32B</b> non-commercial — FLUX.2 family-তে শুধু <b>4B klein</b>-টাই Apache 2.0।</div>
 
   <h3>⛔ Dead / Changed / Worsened (2025–26)</h3>
@@ -826,6 +866,10 @@ footer h3{margin-top:0}
     <li><b>Gemini TTS — তারিখ পিছিয়েছে (update #3):</b> intro API price 1 Jan 2027 থেকে double; Gemini 2.5/3.1 TTS preview retirement Google <b>17 Nov থেকে সরিয়ে 18 Dec 2026</b> করেছে (replacements: gemini-3.8-flash-tts / gemini-3.8-flash-lite-tts, GA 22 Sep 2026)। Gemini 2.5 Pro/Flash 1 Dec 2026-এ retire হবে, তবে calls auto-rerouted হবে।</li>
     <li><b>Claude:</b> $20 Pro price ধরে থাকলেও sources বলছে effective usage tightened / peak-hour burn বেড়েছে 2026-এ (Anthropic disputed করেছে) — কেনার সময় verify করো।</li>
     <li><b>Piper-এর active fork MIT → GPL-3.0</b> হয়েছে (original repo archived Oct 2025)।</li>
+    <li><b>Qwen4-Max preview — RETIRED 25 Nov 2026 (update #4):</b> hosted <span class="cmd">qwen4-max-preview</span> (11–25 Nov) শেষ; Qwen4-Max GA API-only, এখনো কোনো open weights নেই।</li>
+    <li><b>ComfyUI 0.46.0 — DirectML support removed (update #4):</b> official release notes (PR #17711) — AMD/Intel-GPU Windows user-রা 0.45.x বা আগের version-এ থাকবে।</li>
+    <li><b>Ollama 0.40.18 (24 Nov 2026) — JetPack 5 support dropped (update #4)।</b></li>
+    <li><b>PAN2 — datacentre-only (update #4):</b> 29B world-simulation video, ~80 GB VRAM — consumer pick না।</li>
     <li><b>OpenAI TTS API models — retire confirmed:</b> 6 Jan 2027-এ retire হচ্ছে (confirmed) — নতুন কিছু এদের ওপর build কোরো না। Cloud voice-এর নতুন top-rated: <b>ElevenLabs Eleven v4</b> (28 Sep 2026)।</li>
   </ul>
 </section>
@@ -887,9 +931,10 @@ footer h3{margin-top:0}
     <li>Storyboard/cloud image: <a href="http://boords.com/best-storyboard-software">boords.com</a> · <a href="https://ondelva.com/blog/2026/05/best-ai-image-generators-2026-midjourney-flux-ideogram-recraft-firefly">ondelva.com</a></li>
     <li>Cloud video / Adobe: <a href="https://writingmate.ai/blog/best-ai-video-generator-runway-kling-luma-veo-2026">writingmate.ai</a> · <a href="https://www.dreamdrive.ai/learn/cross-platform/ai-video-cost-which-platform-for-what/">dreamdrive.ai</a> · <a href="https://www.provideocoalition.com/adobes-ibc-release-for-premiere-and-after-effects/">provideocoalition.com</a></li>
     <li>Social: <a href="https://quasa.io/stories/canva-pro-vs-adobe-express-a-24-gap-hides-two-different-ai-limits">quasa.io</a> · <a href="https://theplainmanual.com/canva-vs-adobe-express/">theplainmanual.com</a></li>
+    <li>Update #4 (26 Nov 2026): Inkling 2 Mini, Kitten TTS 2 family, indic-tiny-tts-bengali, MOSS-Image 4-step LoRA, pi-H3 1.0, PAN2 — সংশ্লিষ্ট model card / release notes · Ollama releases — <a href="https://github.com/ollama/ollama/releases">github.com/ollama/ollama/releases</a> (v0.40.18 stable) · ComfyUI releases — <a href="https://github.com/Comfy-Org/ComfyUI/releases">github.com/Comfy-Org/ComfyUI/releases</a> (v0.46.0, DirectML removal PR #17711)</li>
     <li>Update #3 (19 Nov 2026): ZONOS3-Mini — <a href="https://huggingface.co/Zyphra/ZONOS3-Mini">huggingface.co/Zyphra/ZONOS3-Mini</a> · MiniMax H3-Image — <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3-Image">huggingface.co/MiniMaxAI/MiniMax-H3-Image</a> · ComfyUI releases — <a href="https://github.com/Comfy-Org/ComfyUI/releases">github.com/Comfy-Org/ComfyUI/releases</a> (v0.45.0, v0.46.0) · Ollama releases — <a href="https://github.com/ollama/ollama/releases">github.com/ollama/ollama/releases</a> (v0.40.16 stable, v0.40.17 pre-release) · Gemini deprecations — <a href="https://ai.google.dev/gemini-api/docs/deprecations">ai.google.dev/gemini-api/docs/deprecations</a> · Qwen4-Max GA — <a href="https://theddari.com/en/learn/qwen4-max-api-pricing-regions-guide">theddari.com</a> · EQ-Bench Creative Writing v3 / Muse Glimmer — <a href="https://vdf.ai/blog/best-local-llm-for-writing/">vdf.ai</a> · Qwen3.6 sizes/licence — <a href="https://axiomi.si/guides/run-qwen-3-6-locally">axiomi.si</a></li>
   </ul>
-  <p class="small">Research window: late 2025 – Nov 2026 · <b>সর্বশেষ আপডেট: 19 November 2026</b> (Weekly update #3)। সব price/spec official বা reputable 2025–26 page থেকে নেওয়া index read — hands-on test না। Licence গুলো summary মাত্র, legal advice না: download করার আগে প্রতিটা checkpoint-এর নিজের model card পড়ো।</p>
+  <p class="small">Research window: late 2025 – Nov 2026 · <b>সর্বশেষ আপডেট: 26 November 2026</b> (Weekly update #4)। সব price/spec official বা reputable 2025–26 page থেকে নেওয়া index read — hands-on test না। Licence গুলো summary মাত্র, legal advice না: download করার আগে প্রতিটা checkpoint-এর নিজের model card পড়ো।</p>
 </footer>
 
 </div>
